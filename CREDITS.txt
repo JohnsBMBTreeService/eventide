@@ -1,10 +1,110 @@
 # Eventide: Shards of the Maw — Credits
 
-Web prototype web-2d-r1b
+Web prototype web-2d-r2
 
 ## Art and sound
 
-The current placeholder art and procedurally synthesized sound effects are original, in-house work created for Eventide: Shards of the Maw. The art pipeline is being replaced by Sprite's CC0 and original assets; those assets will be credited here when they are added.
+Hearthmoor environment art, ground tiles, decals, mist layers, and Maw sky are Sprite's CC0 1.0 original procedural work and CC0 1.0 textures for Eventide: Shards of the Maw, baked offline into 2D isometric sprites with normal maps. Character, enemy, node, tool, weapon, and station icons/sprites that are not yet replaced remain original in-house placeholders, and sound effects are procedurally synthesized in-house.
+
+### Hearthmoor Environment Kit (CC0 1.0)
+
+All third-party textures used here are Creative Commons CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/. Attribution is not required.
+
+- ambientCG license: https://ambientcg.com/license
+- Poly Haven license: https://polyhaven.com/license
+
+All geometry and the remaining art are original procedural work made for this project with Blender, Python, NumPy and Pillow, dedicated to CC0 1.0. Original assets have no external source URL.
+
+**Concept art:** Neither style/concept_hearthmoor_iso.png nor style/concept_hearthmoor_wide.png was made with an AI image generator. Both are Blender renders of this kit; the wide frame uses the procedural sky panorama. No AI-generated concept art is included. The Diablo Immortal screenshots in docs/reference/ were used for mood only and are not included in any asset.
+
+## Textures
+
+Each source below supplies color, normal (OpenGL) and roughness maps.
+
+| Material | Source | Source URL | License |
+|---|---|---|---|
+| birch_bark | ambientCG Bark009 | https://ambientcg.com/a/Bark009 | CC0 1.0 |
+| root_bark | ambientCG Bark003 | https://ambientcg.com/a/Bark003 | CC0 1.0 |
+| dead_wood | ambientCG Bark014 | https://ambientcg.com/a/Bark014 | CC0 1.0 |
+| planks | ambientCG Planks012 | https://ambientcg.com/a/Planks012 | CC0 1.0 |
+| dark_planks | ambientCG Planks023A | https://ambientcg.com/a/Planks023A | CC0 1.0 |
+| sack (desaturated and tinted burlap) | ambientCG Fabric084 | https://ambientcg.com/a/Fabric084 | CC0 1.0 |
+| moss | ambientCG Moss002 | https://ambientcg.com/a/Moss002 | CC0 1.0 |
+| grass | ambientCG Ground037 | https://ambientcg.com/a/Ground037 | CC0 1.0 |
+| flagstone | ambientCG PavingStones036 | https://ambientcg.com/a/PavingStones036 | CC0 1.0 |
+| dirt | Poly Haven dirt | https://polyhaven.com/a/dirt | CC0 1.0 |
+| dirt_path | Poly Haven stony_dirt_path | https://polyhaven.com/a/stony_dirt_path | CC0 1.0 |
+| farm_soil | Poly Haven farm_soil | https://polyhaven.com/a/farm_soil | CC0 1.0 |
+| rock | Poly Haven rock_face | https://polyhaven.com/a/rock_face | CC0 1.0 |
+| stone_wall | Poly Haven rustic_stone_wall | https://polyhaven.com/a/rustic_stone_wall | CC0 1.0 |
+| thatch | Poly Haven reed_roof_03 | https://polyhaven.com/a/reed_roof_03 | CC0 1.0 |
+| leaf and leaf_dark (leaf_cluster) | Original procedural leaf card | No external URL | CC0 1.0 |
+| iron, lantern | Original material values | No external URL | CC0 1.0 |
+
+## Per-asset credits
+
+Paths are relative to assets/.
+
+| Asset | Source URL | License |
+|---|---|---|
+| env/barn.glb | Original procedural model; stone_wall: https://polyhaven.com/a/rustic_stone_wall, dark_planks: https://ambientcg.com/a/Planks023A, dead_wood: https://ambientcg.com/a/Bark014, planks: https://ambientcg.com/a/Planks012, thatch: https://polyhaven.com/a/reed_roof_03 | CC0 1.0 |
+| env/birch_a.glb | Original procedural model; birch_bark: https://ambientcg.com/a/Bark009 | CC0 1.0 |
+| env/birch_b.glb | Original procedural model; birch_bark: https://ambientcg.com/a/Bark009 | CC0 1.0 |
+| env/birch_c.glb | Original procedural model; birch_bark: https://ambientcg.com/a/Bark009 | CC0 1.0 |
+| env/bush_a.glb | Original procedural model and original leaf cards; dead_wood: https://ambientcg.com/a/Bark014 | CC0 1.0 |
+| env/bush_b.glb | Original procedural model; moss: https://ambientcg.com/a/Moss002 | CC0 1.0 |
+| env/cart.glb | Original procedural model; planks: https://ambientcg.com/a/Planks012, dark_planks: https://ambientcg.com/a/Planks023A, thatch: https://polyhaven.com/a/reed_roof_03 | CC0 1.0 |
+| env/dead_tree.glb | Original procedural model; dead_wood: https://ambientcg.com/a/Bark014 | CC0 1.0 |
+| env/farmhouse_shell.glb | Original procedural model; stone_wall: https://polyhaven.com/a/rustic_stone_wall, planks: https://ambientcg.com/a/Planks012, dark_planks: https://ambientcg.com/a/Planks023A, thatch: https://polyhaven.com/a/reed_roof_03, rock: https://polyhaven.com/a/rock_face, moss: https://ambientcg.com/a/Moss002 | CC0 1.0 |
+| env/fence_post.glb | Original procedural model; planks: https://ambientcg.com/a/Planks012 | CC0 1.0 |
+| env/fence_straight.glb | Original procedural model; planks: https://ambientcg.com/a/Planks012, dark_planks: https://ambientcg.com/a/Planks023A | CC0 1.0 |
+| env/giant_rootbound_tree_a.glb | Original procedural model; root_bark: https://ambientcg.com/a/Bark003, moss: https://ambientcg.com/a/Moss002 | CC0 1.0 |
+| env/giant_rootbound_tree_b.glb | Original procedural model; root_bark: https://ambientcg.com/a/Bark003, moss: https://ambientcg.com/a/Moss002 | CC0 1.0 |
+| env/grass_clump_a.glb | Original procedural model; moss: https://ambientcg.com/a/Moss002, grass: https://ambientcg.com/a/Ground037 | CC0 1.0 |
+| env/grass_clump_b.glb | Original procedural model; moss: https://ambientcg.com/a/Moss002, grass: https://ambientcg.com/a/Ground037 | CC0 1.0 |
+| env/haystack.glb | Original procedural model; thatch: https://polyhaven.com/a/reed_roof_03, dark_planks: https://ambientcg.com/a/Planks023A | CC0 1.0 |
+| env/lantern_post.glb | Original procedural model; stone_wall: https://polyhaven.com/a/rustic_stone_wall, moss: https://ambientcg.com/a/Moss002, dark_planks: https://ambientcg.com/a/Planks023A | CC0 1.0 |
+| env/maw.glb | Original procedural model | CC0 1.0 |
+| env/mist_card.glb | Original procedural model | CC0 1.0 |
+| env/rock_a.glb | Original procedural model; rock: https://polyhaven.com/a/rock_face, moss: https://ambientcg.com/a/Moss002 | CC0 1.0 |
+| env/rock_b.glb | Original procedural model; rock: https://polyhaven.com/a/rock_face | CC0 1.0 |
+| env/rock_c.glb | Original procedural model; rock: https://polyhaven.com/a/rock_face, moss: https://ambientcg.com/a/Moss002 | CC0 1.0 |
+| env/ruin_archway.glb | Original procedural model; stone_wall: https://polyhaven.com/a/rustic_stone_wall, moss: https://ambientcg.com/a/Moss002 | CC0 1.0 |
+| env/ruin_pillar.glb | Original procedural model; stone_wall: https://polyhaven.com/a/rustic_stone_wall, moss: https://ambientcg.com/a/Moss002 | CC0 1.0 |
+| env/ruin_rubble_pile.glb | Original procedural model; stone_wall: https://polyhaven.com/a/rustic_stone_wall, moss: https://ambientcg.com/a/Moss002, rock: https://polyhaven.com/a/rock_face | CC0 1.0 |
+| env/ruin_stair_plinth.glb | Original procedural model; stone_wall: https://polyhaven.com/a/rustic_stone_wall, moss: https://ambientcg.com/a/Moss002 | CC0 1.0 |
+| env/ruin_wall_broken.glb | Original procedural model; stone_wall: https://polyhaven.com/a/rustic_stone_wall, moss: https://ambientcg.com/a/Moss002 | CC0 1.0 |
+| env/ruin_wall_segment.glb | Original procedural model; stone_wall: https://polyhaven.com/a/rustic_stone_wall, moss: https://ambientcg.com/a/Moss002 | CC0 1.0 |
+| env/scarecrow.glb | Original procedural model; dark_planks: https://ambientcg.com/a/Planks023A, sack: https://ambientcg.com/a/Fabric084, thatch: https://polyhaven.com/a/reed_roof_03 | CC0 1.0 |
+| env/twisted_tree.glb | Original procedural model; dead_wood: https://ambientcg.com/a/Bark014 | CC0 1.0 |
+| env/well.glb | Original procedural model; stone_wall: https://polyhaven.com/a/rustic_stone_wall, moss: https://ambientcg.com/a/Moss002, rock: https://polyhaven.com/a/rock_face, planks: https://ambientcg.com/a/Planks012, dark_planks: https://ambientcg.com/a/Planks023A, thatch: https://polyhaven.com/a/reed_roof_03, sack: https://ambientcg.com/a/Fabric084 | CC0 1.0 |
+| sprites/tiles/tile_grass_albedo.png, sprites/tiles/tile_grass_normal.png, env/ground_sources/ground_grass_moss_color.png, env/ground_sources/ground_grass_moss_normal.png | Original composite; grass: https://ambientcg.com/a/Ground037, moss: https://ambientcg.com/a/Moss002 | CC0 1.0 |
+| sprites/tiles/tile_dirt_albedo.png, sprites/tiles/tile_dirt_normal.png, env/ground_sources/ground_dirt_path_color.png, env/ground_sources/ground_dirt_path_normal.png | Original composite; dirt_path: https://polyhaven.com/a/stony_dirt_path | CC0 1.0 |
+| sprites/tiles/tile_farmland_albedo.png, sprites/tiles/tile_farmland_normal.png, env/ground_sources/ground_farmland_rows_color.png, env/ground_sources/ground_farmland_rows_normal.png | Original composite; farm_soil: https://polyhaven.com/a/farm_soil | CC0 1.0 |
+| sprites/tiles/tile_stone_albedo.png, sprites/tiles/tile_stone_normal.png, env/ground_sources/ground_mossy_flagstone_color.png, env/ground_sources/ground_mossy_flagstone_normal.png | Original composite; flagstone: https://ambientcg.com/a/PavingStones036, moss: https://ambientcg.com/a/Moss002 | CC0 1.0 |
+| sprites/sky/env_maw_sky.png | Original work; no external URL | CC0 1.0 |
+| sprites/sky/env_maw_sky_4096x1024.png | Original work; no external URL | CC0 1.0 |
+| sprites/sky/maw_billboard.png | Original work; no external URL | CC0 1.0 |
+| sprites/sky/mist_far.png | Original work; no external URL | CC0 1.0 |
+| sprites/sky/mist_mid.png | Original work; no external URL | CC0 1.0 |
+| sprites/sky/mist_near.png | Original work; no external URL | CC0 1.0 |
+| sprites/sky/mist_wisp.png | Original work; no external URL | CC0 1.0 |
+| style/palette.png | Original work; no external URL | CC0 1.0 |
+| style/palette.json | Original work; no external URL | CC0 1.0 |
+| style/STYLE.md | Original work; no external URL | CC0 1.0 |
+| style/concept_hearthmoor_iso.png | Original Blender render and composite; https://polyhaven.com/a/rustic_stone_wall, https://ambientcg.com/a/Planks023A, https://ambientcg.com/a/Bark014, https://ambientcg.com/a/Planks012, https://polyhaven.com/a/reed_roof_03, https://ambientcg.com/a/Bark009, https://ambientcg.com/a/Moss002, https://polyhaven.com/a/rock_face, https://ambientcg.com/a/Bark003, https://ambientcg.com/a/Ground037, https://ambientcg.com/a/Fabric084, https://polyhaven.com/a/stony_dirt_path, https://polyhaven.com/a/farm_soil, https://ambientcg.com/a/PavingStones036 | CC0 1.0 |
+| style/concept_hearthmoor_wide.png | Original Blender render and composite; https://polyhaven.com/a/rustic_stone_wall, https://ambientcg.com/a/Planks023A, https://ambientcg.com/a/Bark014, https://ambientcg.com/a/Planks012, https://polyhaven.com/a/reed_roof_03, https://ambientcg.com/a/Bark009, https://ambientcg.com/a/Moss002, https://polyhaven.com/a/rock_face, https://ambientcg.com/a/Bark003, https://ambientcg.com/a/Ground037, https://ambientcg.com/a/Fabric084, https://polyhaven.com/a/stony_dirt_path | CC0 1.0 |
+| env/preview-hearthmoor-kit.png | Original Blender render and composite; https://polyhaven.com/a/rustic_stone_wall, https://ambientcg.com/a/Planks023A, https://ambientcg.com/a/Bark014, https://ambientcg.com/a/Planks012, https://polyhaven.com/a/reed_roof_03, https://ambientcg.com/a/Bark009, https://ambientcg.com/a/Moss002, https://polyhaven.com/a/rock_face, https://ambientcg.com/a/Bark003, https://ambientcg.com/a/Ground037, https://ambientcg.com/a/Fabric084, https://polyhaven.com/a/stony_dirt_path, https://polyhaven.com/a/farm_soil, https://ambientcg.com/a/PavingStones036, https://polyhaven.com/a/dirt | CC0 1.0 |
+| env/contact-sheet-hearthmoor-kit.png | Original Blender render and composite; https://polyhaven.com/a/rustic_stone_wall, https://ambientcg.com/a/Planks023A, https://ambientcg.com/a/Bark014, https://ambientcg.com/a/Planks012, https://polyhaven.com/a/reed_roof_03, https://ambientcg.com/a/Bark009, https://ambientcg.com/a/Moss002, https://polyhaven.com/a/rock_face, https://ambientcg.com/a/Bark003, https://ambientcg.com/a/Ground037, https://ambientcg.com/a/Fabric084 | CC0 1.0 |
+| env/bush_a_v1.glb (backup) | Original procedural model; moss: https://ambientcg.com/a/Moss002; dead_wood: https://ambientcg.com/a/Bark014; original leaf cards | CC0 1.0 |
+| sprites/tiles/tile_grass_b_albedo.png, sprites/tiles/tile_grass_b_normal.png, env/ground_sources/ground_grass_moss_b_color.png, env/ground_sources/ground_grass_moss_b_normal.png | Original composite; grass: https://ambientcg.com/a/Ground037; moss: https://ambientcg.com/a/Moss002 | CC0 1.0 |
+| sprites/tiles/tile_grass_c_albedo.png, sprites/tiles/tile_grass_c_normal.png, env/ground_sources/ground_grass_moss_c_color.png, env/ground_sources/ground_grass_moss_c_normal.png | Original composite; grass: https://ambientcg.com/a/Ground037; moss: https://ambientcg.com/a/Moss002; dirt: https://polyhaven.com/a/dirt | CC0 1.0 |
+| sprites/tiles/decal_moss_patch_albedo.png, sprites/tiles/decal_moss_patch_normal.png | Original decal; moss: https://ambientcg.com/a/Moss002 | CC0 1.0 |
+| sprites/tiles/decal_dirt_scuff_albedo.png, sprites/tiles/decal_dirt_scuff_normal.png | Original decal; dirt: https://polyhaven.com/a/dirt | CC0 1.0 |
+| sprites/tiles/decal_birch_leaves_albedo.png, sprites/tiles/decal_birch_leaves_normal.png | Original procedural decal; no external URL | CC0 1.0 |
+| sprites/tiles/decal_flowers_weeds_albedo.png, sprites/tiles/decal_flowers_weeds_normal.png | Original procedural decal; no external URL | CC0 1.0 |
+
+The existing developer files sprites/tiles/tile_water_*, sprites/fx/* and sprites/env/* are not part of this delivery.
 
 ## Engine
 
