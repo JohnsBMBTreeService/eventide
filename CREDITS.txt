@@ -1,0 +1,22 @@
+# Eventide: Shards of the Maw — Credits
+
+Web prototype web-2d-r1b
+
+## Art and sound
+
+The current placeholder art and procedurally synthesized sound effects are original, in-house work created for Eventide: Shards of the Maw. The art pipeline is being replaced by Sprite's CC0 and original assets; those assets will be credited here when they are added.
+
+## Engine
+
+This game uses Godot Engine 4.8, available under the MIT License. Godot is made by the Godot Engine contributors and Juan Linietsky and Ariel Manzur. The splash screen and application icons are Godot's default images.
+
+The default interface font is Open Sans, copyright 2020 The Open Sans Project Authors, under the SIL Open Font License 1.1.
+Portions of this software are copyright 1996-2026 The FreeType Project (https://freetype.org). All rights reserved.
+
+## Licenses
+
+- GODOT_LICENSE.txt: the Godot Engine MIT License.
+- GODOT_COPYRIGHT.txt: Godot Engine's full third-party copyright and license notices.
+- GODOT_WEB_NOTICES.txt: Emscripten and musl notices for the web runtime.
+
+These files are included in the game's Credits screen and are also available beside index.html.
