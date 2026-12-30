@@ -1,10 +1,24 @@
 # Eventide: Shards of the Maw — Credits
 
-Web prototype web-2d-r3b
+Web prototype web-2d-r5
+
+## r5 Pixel Art (pixel_v3, CC0 1.0)
+
+All pixel art shipped in r5 is Sprite's original procedural work for Eventide: Shards of the Maw, drawn with Python and Pillow on the shared 64-color Eventide v3 palette, and dedicated to CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No third-party or AI-generated images are used. 494 manifest entries under assets/pixel/:
+
+- Characters (assets/pixel/characters/): player_ragebound and player_riftweaver (8 clips each); enemies enemy_hollowed, enemy_hollowed_brute, enemy_gloomhound, enemy_dominion_soldier, enemy_dominion_commander (6 clips each); NPCs npc_rowan, npc_mara, npc_eldric, npc_nyra, npc_caldus, npc_gatewright_engineer (idle, talk, walk).
+- Portraits (assets/pixel/portraits/): 10 portraits at 64x64 for both player paths, the six NPCs, and the Dominion soldier and commander.
+- World (assets/pixel/tiles, env, props, nodes, sky): ground tiles, dirt and water transitions and decals; trees, bushes, rocks, buildings, fences, ruins and lantern posts; village chapel, wagon wreck, ruined watchtower, forge and crafting bench; 30 resource nodes; Maw sky, Maw billboard and mist layers.
+- Icons (assets/pixel/icons/): 36 weapon icons, 150 named armor icons, 78 item icons, 11 skill icons and 5 quality frames, all 32x32.
+- Effects (assets/pixel/fx/): 37 animated sheets, 12 elements x projectile/burst/aoe plus level-up.
+
+## r4 Story Art (CC0 1.0)
+
+Sprite's r4 delivery for the Prologue and Chapter 1: NPCs Rowan, Mara, Eldric, Nyra, Brother Caldus and the Gatewright engineer; Dominion soldier and Dominion commander; story props village chapel, wagon wreck and ruined watchtower; and dialogue portraits for those NPCs and Dominion characters. All are original CC0 1.0 work (portraits from CC0 sources listed in assets/portraits/CREDITS.md). In r5 these realistic versions are replaced on screen by the pixel art above and are not shipped in the r5 web build; the prerendered fallback in the source tree still uses them.
 
 ## Art and sound
 
-Hearthmoor environment art, ground tiles, decals, mist layers, and Maw sky are Sprite's CC0 1.0 original procedural work and CC0 1.0 textures for Eventide: Shards of the Maw, baked offline into 2D isometric sprites with normal maps. Character, enemy, node, tool, weapon, and station icons/sprites that are not yet replaced remain original in-house placeholders, and sound effects are procedurally synthesized in-house.
+Hearthmoor environment art, ground tiles, decals, mist layers, and Maw sky are Sprite's CC0 1.0 original procedural work and CC0 1.0 textures for Eventide: Shards of the Maw, baked offline into 2D isometric sprites with normal maps. Since r5 the game draws Sprite's original CC0 chibi pixel art (see below) for characters, enemies, NPCs, portraits, world, props, nodes, icons and effects. Sound effects are procedurally synthesized in-house.
 
 ### Hearthmoor Environment Kit (CC0 1.0)
 
