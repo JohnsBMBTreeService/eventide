@@ -1,6 +1,6 @@
 # Eventide: Shards of the Maw — Credits
 
-Web prototype web-2d-r2
+Web prototype web-2d-r3b
 
 ## Art and sound
 
@@ -104,7 +104,7 @@ Paths are relative to assets/.
 | sprites/tiles/decal_birch_leaves_albedo.png, sprites/tiles/decal_birch_leaves_normal.png | Original procedural decal; no external URL | CC0 1.0 |
 | sprites/tiles/decal_flowers_weeds_albedo.png, sprites/tiles/decal_flowers_weeds_normal.png | Original procedural decal; no external URL | CC0 1.0 |
 
-The existing developer files sprites/tiles/tile_water_*, sprites/fx/* and sprites/env/* are not part of this delivery.
+Shipped baked 2D sprites under `assets/sprites/env/*`, `assets/sprites/characters/*`, `assets/sprites/enemies/*`, `assets/sprites/stations/*`, `assets/sprites/fx/*`, and `assets/icons/*` are Sprite's CC0 1.0 procedural work and ambientCG / Poly Haven CC0 1.0 textures baked offline for Eventide: Shards of the Maw. `sprites/tiles/tile_water_*`, `sprites/fx/fog_wisp.png`, `light_radial.png`, and `shadow_blob.png` are original in-house CC0 1.0 placeholders.
 
 ## Engine
 
@@ -120,3 +120,22 @@ Portions of this software are copyright 1996-2026 The FreeType Project (https://
 - GODOT_WEB_NOTICES.txt: Emscripten and musl notices for the web runtime.
 
 These files are included in the game's Credits screen and are also available beside index.html.
+
+### Characters, Stations, Tools & Item Icons (CC0 1.0)
+
+- **Characters v3** (`player_ragebound`, `player_riftweaver`, `enemy_hollowed`, `enemy_hollowed_brute`, `enemy_gloomhound`): Sprite's CC0 1.0 procedural work built on MPFB2 / MakeHuman CC0 base mesh & 53-bone rig and Quaternius CC0 wolf, baked offline into 8-direction animated 2D sprite sheets + normal maps.
+- **Stations** (`station_forge`, `station_crafting_bench`): Sprite's CC0 1.0 procedural Blender 4.2 models with ambientCG / Poly Haven CC0 textures, baked offline to 2D dimetric sprites + normal maps.
+- **Item & Tool Icons** (`assets/icons/items/`): 54 CC0 1.0 128×128 icons rendered by Sprite with ambientCG / Poly Haven CC0 textures.
+
+### Named Weapon Icons & Element VFX (CC0 1.0)
+
+- **Named Weapon Icons** (`assets/icons/weapons/`): 36 CC0 1.0 128×128 icons rendered by Sprite in Blender 4.2 with ambientCG / Poly Haven CC0 textures.
+- **Element VFX Sprite Sheets** (`assets/sprites/fx/fx_<element>_{projectile,burst,aoe}.png`): 36 CC0 1.0 procedural 2D VFX sheets by Sprite across 12 elements (fire, frost, shadow, holy, soul, spirit, poison, arcane, lightning, nature, void, blood).
+
+### Skills Icons, Quality Frames & Level-Up FX (CC0 1.0)
+
+- **Skill Icons, Quality Frames, Material Icons & Level-Up FX** (`assets/icons/skills/`, `assets/icons/frames/`, `assets/icons/items/{leather,cloth,fiber,herbs}_t1..t6.png`, `assets/sprites/fx/fx_level_up.png`): Original procedural CC0 1.0 artwork by Sprite.
+
+## Named Armor Icons (150 pieces — r3)
+- **Source:** Original procedural 3D geometry & materials by Sprite (Blender 4.2 Cycles), `assets/icons/armor/`.
+- **License:** CC0 1.0 Universal (Public Domain).

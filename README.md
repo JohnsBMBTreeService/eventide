@@ -1,6 +1,6 @@
 # Eventide: Shards of the Maw
 
-A single-player 2D action RPG **prototype** set in Hearthmoor. Version: web-2d-r1b.
+A single-player 2D action RPG **prototype** set in Hearthmoor. Version: web-2d-r4b.
 
 Explore Hearthmoor, gather resources, craft at the Lastlight Forge, and fight Hollowed and Gloomhounds. Equip a great axe to play as Ragebound or an orb to play as Riftweaver. Switch equipment outside combat.
 
